@@ -1,0 +1,22 @@
+[project]
+name = "trumpv2"
+version = "0.1.0"
+description = "Reproducible topic and exploratory market analysis of Donald Trump's Truth Social posts."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bertopic>=0.17.4",
+    "faiss-cpu>=1.14.3",
+    "hdbscan>=0.8.41",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.5.0",
+    "kagglehub[pandas-datasets]>=1.0.2",
+    "matplotlib>=3.11.0",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "sentence-transformers>=5.5.1",
+    "umap-learn>=0.5.9.post2",
+    "yfinance>=1.0",
+]
